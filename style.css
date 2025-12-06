@@ -75,7 +75,7 @@
         .mobile-item {
             padding: 15px 20px;
             border-bottom: 1px solid rgba(255,255,255,0.2);
-            color: white;
+            color:black;
             font-size: 18px;
             text-align: center;
             cursor: pointer;
@@ -219,7 +219,7 @@
         @media screen and (min-width: 600px) {
             .item {
                 display: block;
-                color: white;
+                color:black;
                 font-weight: bold;
                 cursor: pointer;
                 padding: 5px 10px;
