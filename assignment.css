@@ -1,0 +1,370 @@
+
+
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background: #efefef;
+            color: #000;
+            box-sizing: border-box;
+        }
+        
+        * {
+            box-sizing: inherit;
+        }
+        
+        
+        .container1 {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background: #FF7070;
+            height: 50px;
+            padding: 0 10px;
+            position: relative;
+        }
+        
+        
+        .item {
+            display: none;
+        }
+        
+        
+        .menu-icon {
+            display: block;
+            cursor: pointer;
+            padding: 5px;
+        }
+        
+        .menu-icon img {
+            height: 20px;
+            width: auto;
+        }
+        
+      
+        #menu-toggle {
+            display: none;
+        }
+        
+        
+        .mobile-menu {
+            position: fixed;
+            top: 50px;
+            left: 0;
+            width: 100%;
+            background: #FF7070;
+            z-index: 1000;
+            display: none;
+            flex-direction: column;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+        
+        #menu-toggle:checked ~ .mobile-menu {
+            display: flex;
+        }
+        
+        #menu-toggle:checked + .menu-icon .menu-open {
+            display: none;
+        }
+        
+        #menu-toggle:not(:checked) + .menu-icon .menu-close {
+            display: none;
+        }
+        
+        .mobile-item {
+            padding: 15px 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            color: white;
+            font-size: 18px;
+            text-align: center;
+            cursor: pointer;
+        }
+        
+        .mobile-item:hover {
+            background-color: #ff8a8a;
+        }
+        
+        
+        .main-container {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .container2 {
+            height: auto;
+            min-height: 500px;
+            width: 100%;
+            background: linear-gradient(to right, #fafcc4, #fbc1c3);
+            padding: 30px 20px;
+            order: 2;
+        }
+        
+        .container3 {
+            height: 400px;
+            width: 100%;
+            order: 1;
+        }
+        
+        .image1 {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+        
+        .h1, .p {
+            position: relative;
+            top: 0;
+            padding: 15px;
+            margin: 0;
+        }
+        
+        .h1 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        
+        .button {
+            margin: 20px 15px;
+            padding: 12px 30px;
+            background-color: #ff4747;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        
+        
+        .main-container2 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(to right, #fdf5c4, #fbbdc4, #e7b8ff);
+            padding: 30px 15px;
+        }
+        
+        .main1 {
+            height: auto;
+            width: 100%;
+            max-width: 500px;
+            border: none;
+            margin: 20px 0;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .left-images {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .image-1, .image-2 {
+            height: 250px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        
+        .image-3 {
+            height: 300px;
+            width: 100%;
+            object-fit: cover;
+        }
+        
+        .div-1, .div-2, .div-3 {
+            padding: 0;
+        }
+        
+        .content {
+            margin: 30px 0;
+            background: #ff6f6f;
+            padding: 25px;
+            width: 100%;
+            max-width: 500px;
+        }
+        
+        .content-1 p {
+            margin: 0 0 15px 0;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        
+        .content-1 h2 {
+            margin: 0 0 25px 0;
+            font-size: 28px;
+            line-height: 1.2;
+        }
+        
+        .click {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+        
+        .click span {
+            font-size: 20px;
+        }
+        
+        /* Tablet Styles */
+        @media screen and (min-width: 600px) {
+            .item {
+                display: block;
+                color: white;
+                font-weight: bold;
+                cursor: pointer;
+                padding: 5px 10px;
+            }
+            
+            .menu-icon {
+                display: none;
+            }
+            
+            .main-container {
+                flex-direction: row;
+            }
+            
+            .container2, .container3 {
+                width: 50%;
+                height: 500px;
+            }
+            
+            .container2 {
+                padding: 60px 40px;
+                order: 1;
+            }
+            
+            .container3 {
+                order: 2;
+            }
+            
+            .h1 {
+                font-size: 36px;
+                padding: 30px 30px 20px 30px;
+            }
+            
+            .p {
+                padding: 0 30px;
+            }
+            
+            .button {
+                margin: 40px 30px;
+            }
+            
+            .main-container2 {
+                flex-direction: row;
+                padding: 60px 40px;
+            }
+            
+            .main1 {
+                flex-direction: row;
+                height: 400px;
+                max-width: 600px;
+                margin: 0;
+                gap: 10px;
+            }
+            
+            .left-images {
+                flex-direction: column;
+                width: 50%;
+                gap: 10px;
+            }
+            
+            .image-1, .image-2 {
+                height: 195px;
+                width: 100%;
+            }
+            
+            .div-3 {
+                width: 50%;
+            }
+            
+            .image-3 {
+                height: 400px;
+                width: 100%;
+            }
+            
+            .content {
+                margin: 0 0 0 40px;
+                padding: 40px;
+                max-width: 400px;
+            }
+            
+            .content-1 h2 {
+                font-size: 32px;
+            }
+        }
+        
+        /* Desktop Styles */
+        @media screen and (min-width: 1024px) {
+            .container1 {
+                justify-content: center;
+                gap: 40px;
+            }
+            
+            .item {
+                display: block;
+            }
+            
+            .main-container {
+                height: calc(100vh - 50px);
+            }
+            
+            .container2, .container3 {
+                height: 100%;
+            }
+            
+            .h1 {
+                font-size: 42px;
+                padding: 80px 60px 30px 60px;
+            }
+            
+            .p {
+                font-size: 18px;
+                padding: 0 60px;
+                line-height: 1.6;
+            }
+            
+            .button {
+                margin: 60px;
+                padding: 15px 40px;
+                font-size: 18px;
+            }
+            
+            .main-container2 {
+                height: 100vh;
+                padding: 80px;
+            }
+            
+            .main1 {
+                height: 500px;
+                max-width: 800px;
+            }
+            
+            .image-1, .image-2 {
+                height: 245px;
+            }
+            
+            .image-3 {
+                height: 500px;
+            }
+            
+            .content {
+                padding: 60px;
+                max-width: 500px;
+            }
+            
+            .content-1 h2 {
+                font-size: 36px;
+            }
+        }
+    
